@@ -11,12 +11,13 @@
  */
 class Solution {
 public:
-
 TreeNode* nextright = NULL;
+
     void flatten(TreeNode* root) {
         if(root == NULL){
-            return ;
+            return;
         }
+
         flatten(root->right);
         flatten(root->left);
 
@@ -24,5 +25,7 @@ TreeNode* nextright = NULL;
         root->right = nextright;
         nextright = root;
 
+
+       
     }
 };
