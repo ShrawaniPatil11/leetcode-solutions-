@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/0412-fizz-buzz) |
+| [0507-perfect-number](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/0507-perfect-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 ## Hash Table
 |  |
