@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/0503-next-greater-element-ii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1390-four-divisors](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/1390-four-divisors) |
 | [2596-check-knight-tour-configuration](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/2596-check-knight-tour-configuration) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 ## Depth-First Search
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/0412-fizz-buzz) |
 | [0507-perfect-number](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/0507-perfect-number) |
+| [1390-four-divisors](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/1390-four-divisors) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 ## Hash Table
 |  |
@@ -328,4 +330,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+## Prime Factorization
+|  |
+| ------- |
+| [1390-four-divisors](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/1390-four-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1390-four-divisors](https://github.com/ShrawaniPatil11/leetcode-solutions-/tree/master/1390-four-divisors) |
 <!---LeetCode Topics End-->
